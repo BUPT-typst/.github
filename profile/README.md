@@ -1,6 +1,6 @@
-## BUPT tpyst 模板
+## BUPT typst 模板
 
-天线苦`Word`和`Latex`久矣！
+天下苦`Word`和`Latex`久矣！
 
 本项目旨在制作/收集在大学生活中可能需要的`typst`模板，方便广大学生使用`typst`进行文档编写等相关内容。部分模板会发布到`typst universe`
 
